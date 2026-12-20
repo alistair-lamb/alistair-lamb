@@ -4,7 +4,7 @@
 10+ years across detection engineering, threat hunting, and incident response. CISSP.
 
 ### Featured
-**[flowloom](https://github.com/alistair-lamb/flowloom)**: drop in a pcap or pcapng and get an animated Sankey of who's talking to whom. Filter by any field, replay the timeline, and click any flow for details. It runs entirely in your browser, so your capture never leaves your machine. **[Live demo →](https://alistair-lamb.github.io/flowloom/)**
+**[strayflow](https://github.com/alistair-lamb/strayflow)**: drop in a pcap or pcapng and get an animated Sankey of who's talking to whom. Filter by any field, replay the timeline, and click any flow for details. It runs entirely in your browser, so your capture never leaves your machine. **[Live demo →](https://alistair-lamb.github.io/strayflow/)**
 
 It started as a Splunk app I built years ago, rebuilt as a standalone tool.
 
